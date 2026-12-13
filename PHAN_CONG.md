@@ -43,7 +43,7 @@ Ghi chú: mỗi sinh viên tối đa 40 điểm mỗi phần; A nhận 45 điể
 
 | # | Người | Mục | Việc cần làm | Deadline | Sản phẩm bàn giao | Phụ thuộc | Trạng thái |
 |---:|---|---|---|---|---|---|---|
-| 18 | C | 1.5 | Web demo Streamlit: tải ảnh, hiện loại xe, xác suất từng lớp, ảnh sau tiền xử lý. | 17/12 | `app/app.py` chạy được, ảnh chụp màn hình. | #11 | [ ] Chưa làm |
+| 18 | C | 1.5 | Web demo Streamlit: tải ảnh, hiện loại xe, xác suất từng lớp, ảnh sau tiền xử lý. | 17/12 | `app/app.py` chạy được, ảnh chụp màn hình. | #11 | [x] Đã làm |
 | 19 | C | 3.3 | Gom và đánh số hình, bảng, sơ đồ, có chú thích. | 17/12 | Bộ hình/bảng đã đánh số, cập nhật `figures_index.md`. | #17 | [ ] Chưa làm |
 | 20 | B | 3.1 | Viết chương Phương pháp, Thực nghiệm, Kết luận và hướng phát triển. | 18/12 | Bản nháp các chương. | #17, #19 | [ ] Chưa làm |
 | 21 | B | 3.4 | Làm tài liệu tham khảo IEEE/APA, kiểm tra trích dẫn trong nội dung. | 18/12 | `references.md`, trích dẫn đã chèn. | #20 | [ ] Chưa làm |
