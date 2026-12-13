@@ -1,0 +1,6 @@
+class_index,class_name,display_name,train,val,test,total,ratio_pct,train_class_weight
+0,xe_may,Xe máy,1684,361,362,2407,60.08,0.4158
+1,o_to,Ô tô,708,151,153,1012,25.26,0.9891
+2,xe_tai,Xe tải,232,50,51,333,8.31,3.0183
+3,xe_buyt,Xe buýt,177,38,39,254,6.34,3.9562
+,total,Tổng cộng,2801,600,605,4006,100.0,

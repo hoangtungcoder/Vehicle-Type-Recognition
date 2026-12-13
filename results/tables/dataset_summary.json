@@ -1,0 +1,138 @@
+{
+  "class_names": [
+    "xe_may",
+    "o_to",
+    "xe_tai",
+    "xe_buyt"
+  ],
+  "split_ratios_actual_pct": {
+    "train": 69.92,
+    "val": 14.98,
+    "test": 15.1
+  },
+  "distribution": {
+    "train": {
+      "xe_may": 1684,
+      "o_to": 708,
+      "xe_tai": 232,
+      "xe_buyt": 177
+    },
+    "val": {
+      "xe_may": 361,
+      "o_to": 151,
+      "xe_tai": 50,
+      "xe_buyt": 38
+    },
+    "test": {
+      "xe_may": 362,
+      "o_to": 153,
+      "xe_tai": 51,
+      "xe_buyt": 39
+    }
+  },
+  "totals_by_split": {
+    "train": 2801,
+    "val": 600,
+    "test": 605
+  },
+  "totals_by_class": {
+    "xe_may": 2407,
+    "o_to": 1012,
+    "xe_tai": 333,
+    "xe_buyt": 254
+  },
+  "grand_total": 4006,
+  "imbalance_ratio_max_to_min": 9.48,
+  "train_class_weights": {
+    "xe_may": 0.415825,
+    "o_to": 0.989054,
+    "xe_tai": 3.018319,
+    "xe_buyt": 3.956215
+  },
+  "train_class_weights_by_index": {
+    "0": 0.415825,
+    "1": 0.989054,
+    "2": 3.018319,
+    "3": 3.956215
+  },
+  "processed_metadata": {
+    "total_images": 4006,
+    "extensions": {
+      ".jpg": 4006
+    },
+    "exact_duplicates": 0,
+    "width_px": {
+      "min": 50,
+      "median": 150,
+      "max": 857
+    },
+    "height_px": {
+      "min": 65,
+      "median": 200,
+      "max": 891
+    }
+  },
+  "cleaning_summary": {
+    "xe_may": {
+      "class_name": "xe_may",
+      "display_name": "Xe máy",
+      "raw_folder": "Motobikes",
+      "raw_total_files": 2462,
+      "non_image_files": 0,
+      "broken_images": 0,
+      "exact_duplicates": 0,
+      "unique_valid_raw": 2462,
+      "additional_filtered": 55,
+      "processed_total": 2407,
+      "removed_total": 55,
+      "retention_pct": 97.77
+    },
+    "o_to": {
+      "class_name": "o_to",
+      "display_name": "Ô tô",
+      "raw_folder": "Cars",
+      "raw_total_files": 1081,
+      "non_image_files": 1,
+      "broken_images": 0,
+      "exact_duplicates": 64,
+      "unique_valid_raw": 1016,
+      "additional_filtered": 4,
+      "processed_total": 1012,
+      "removed_total": 69,
+      "retention_pct": 93.62
+    },
+    "xe_tai": {
+      "class_name": "xe_tai",
+      "display_name": "Xe tải",
+      "raw_folder": "Trucks",
+      "raw_total_files": 436,
+      "non_image_files": 0,
+      "broken_images": 0,
+      "exact_duplicates": 103,
+      "unique_valid_raw": 333,
+      "additional_filtered": 0,
+      "processed_total": 333,
+      "removed_total": 103,
+      "retention_pct": 76.38
+    },
+    "xe_buyt": {
+      "class_name": "xe_buyt",
+      "display_name": "Xe buýt",
+      "raw_folder": "Buses",
+      "raw_total_files": 318,
+      "non_image_files": 1,
+      "broken_images": 0,
+      "exact_duplicates": 63,
+      "unique_valid_raw": 254,
+      "additional_filtered": 0,
+      "processed_total": 254,
+      "removed_total": 64,
+      "retention_pct": 79.87
+    }
+  },
+  "artifacts": {
+    "distribution_csv": "results/tables/dataset_distribution.csv",
+    "cleaning_csv": "results/tables/dataset_cleaning_summary.csv",
+    "class_distribution_figure": "results/figures/dataset_class_distribution.png"
+  }
+}

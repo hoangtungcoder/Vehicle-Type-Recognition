@@ -1,0 +1,6 @@
+class_name,display_name,raw_folder,raw_total_files,non_image_files,broken_images,exact_duplicates,unique_valid_raw,additional_filtered,processed_total,removed_total,retention_pct
+xe_may,Xe máy,Motobikes,2462,0,0,0,2462,55,2407,55,97.77
+o_to,Ô tô,Cars,1081,1,0,64,1016,4,1012,69,93.62
+xe_tai,Xe tải,Trucks,436,0,0,103,333,0,333,103,76.38
+xe_buyt,Xe buýt,Buses,318,1,0,63,254,0,254,64,79.87
+total,Tổng cộng,Datasets/*,4297,2,0,230,4065,59,4006,291,93.23

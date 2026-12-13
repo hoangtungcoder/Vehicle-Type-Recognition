@@ -1,0 +1,113 @@
+{
+  "class_names": [
+    "xe_may",
+    "o_to",
+    "xe_tai",
+    "xe_buyt"
+  ],
+  "accuracy": 0.947107438016529,
+  "macro_f1": 0.8715308596445102,
+  "recall_per_class": {
+    "xe_may": 0.9917127071823204,
+    "o_to": 0.954248366013072,
+    "xe_tai": 0.7450980392156863,
+    "xe_buyt": 0.7692307692307693
+  },
+  "confusion_matrix": [
+    [
+      359,
+      2,
+      1,
+      0
+    ],
+    [
+      1,
+      146,
+      5,
+      1
+    ],
+    [
+      2,
+      6,
+      38,
+      5
+    ],
+    [
+      0,
+      3,
+      6,
+      30
+    ]
+  ],
+  "classification_report": {
+    "xe_may": {
+      "precision": 0.9917127071823204,
+      "recall": 0.9917127071823204,
+      "f1-score": 0.9917127071823204,
+      "support": 362.0
+    },
+    "o_to": {
+      "precision": 0.9299363057324841,
+      "recall": 0.954248366013072,
+      "f1-score": 0.9419354838709677,
+      "support": 153.0
+    },
+    "xe_tai": {
+      "precision": 0.76,
+      "recall": 0.7450980392156863,
+      "f1-score": 0.7524752475247525,
+      "support": 51.0
+    },
+    "xe_buyt": {
+      "precision": 0.8333333333333334,
+      "recall": 0.7692307692307693,
+      "f1-score": 0.8,
+      "support": 39.0
+    },
+    "accuracy": 0.947107438016529,
+    "macro avg": {
+      "precision": 0.8787455865620345,
+      "recall": 0.865072470410462,
+      "f1-score": 0.8715308596445102,
+      "support": 605.0
+    },
+    "weighted avg": {
+      "precision": 0.9463475285571407,
+      "recall": 0.947107438016529,
+      "f1-score": 0.9465989531504471,
+      "support": 605.0
+    }
+  },
+  "training": {
+    "class_names": [
+      "xe_may",
+      "o_to",
+      "xe_tai",
+      "xe_buyt"
+    ],
+    "image_size": [
+      64,
+      64
+    ],
+    "hog_options": {
+      "orientations": 9,
+      "pixels_per_cell": [
+        8,
+        8
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ],
+      "block_norm": "L2-Hys",
+      "feature_vector": true
+    },
+    "validation_macro_f1": {
+      "0.001": 0.8669994602467852,
+      "0.01": 0.8398549890501918,
+      "0.1": 0.8283446006048746,
+      "1.0": 0.8429923260260339
+    },
+    "selected_c": 0.001
+  }
+}

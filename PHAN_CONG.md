@@ -16,13 +16,13 @@ Ghi chú: mỗi sinh viên tối đa 40 điểm mỗi phần; A nhận 45 điể
 
 | # | Người | Mục | Việc cần làm | Deadline | Sản phẩm bàn giao | Phụ thuộc | Trạng thái |
 |---:|---|---|---|---|---|---|---|
-| 1 | C | 2.1 | Tải dataset, kiểm tra nhãn, xóa ảnh lỗi/trùng, thống nhất tên 4 lớp. | 02/12 | `data/raw/` sạch, danh sách số ảnh mỗi lớp. | - | [ ] Chưa làm |
-| 2 | C | 2.1 | Chia train/val/test 70/15/15, vẽ biểu đồ phân bố lớp. | 03/12 | `data/processed/`, biểu đồ, bảng thống kê. | #1 | [ ] Chưa làm |
+| 1 | C | 2.1 | Tải dataset, kiểm tra nhãn, xóa ảnh lỗi/trùng, thống nhất tên 4 lớp. | 02/12 | `data/raw/` sạch, danh sách số ảnh mỗi lớp. | - | [x] Đã làm |
+| 2 | C | 2.1 | Chia train/val/test 70/15/15, vẽ biểu đồ phân bố lớp. | 03/12 | `data/processed/`, biểu đồ, bảng thống kê. | #1 | [x] Đã làm |
 | 3 | A | 1.3 | Dựng code CNN transfer learning, chạy thử trên tập con nhỏ. | 03/12 | `src/train.py` chạy được. | - | [ ] Chưa làm |
 | 4 | B | 1.1 | Phân tích ảnh đầu vào (nguồn, kích thước, kênh màu, điều kiện chụp), vẽ sơ đồ pipeline. | 03/12 | Sơ đồ pipeline, đoạn mô tả. | #2 | [ ] Chưa làm |
 | 5 | B | 1.2 | Cài module tiền xử lý: resize, chuẩn hóa, cân bằng histogram, khử nhiễu, augmentation. | 05/12 | `src/preprocess.py`, ảnh trước/sau, giải thích lý do chọn. | #4 | [ ] Chưa làm |
 | 6 | A | 1.3 | Huấn luyện đầy đủ, chỉnh learning rate/batch size/epoch. | 06/12 | `models/model_base.h5`, log huấn luyện. | #2, #5 | [ ] Chưa làm |
-| 7 | C | 2.4 | Cài baseline HOG + SVM, huấn luyện và đo kết quả. | 06/12 | `src/baseline.py`, bảng kết quả baseline. | #2 | [ ] Chưa làm |
+| 7 | C | 2.4 | Cài baseline HOG + SVM, huấn luyện và đo kết quả. | 06/12 | `src/baseline.py`, bảng kết quả baseline. | #2 | [x] Đã làm |
 | 8 | A | 1.3 | Viết ghi chú nguyên lý (tích chập, pooling, softmax) và ý nghĩa tham số. | 07/12 | Ghi chú cho báo cáo. | #6 | [ ] Chưa làm |
 | 9 | Cả nhóm | - | Họp mốc, chốt giao diện giữa các module. | 07/12 | Biên bản ngắn. | #1–#8 | [ ] Chưa làm |
 
