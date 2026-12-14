@@ -1,0 +1,10 @@
+﻿class,precision,recall,f1_score,support
+xe_may,1.0,0.9945,0.9972,362
+o_to,0.9931,0.9412,0.9664,153
+xe_tai,0.8947,1.0,0.9444,51
+xe_buyt,0.8837,0.9744,0.9268,39
+macro avg,0.9429,0.9775,0.9587,605
+weighted avg,0.9819,0.9802,0.9805,605
+accuracy,,,0.9802,605
+fps_single_image,,,0.87,
+fps_batch_32,,,73.59,

@@ -1,0 +1,32 @@
+{
+  "model_base.h5": {
+    "clean": {
+      "accuracy": 0.9818,
+      "macro_f1": 0.9607
+    },
+    "gaussian_blur": {
+      "accuracy": 0.9157,
+      "macro_f1": 0.7608
+    },
+    "motion_blur": {
+      "accuracy": 0.8793,
+      "macro_f1": 0.6671
+    },
+    "low_light": {
+      "accuracy": 0.9835,
+      "macro_f1": 0.9623
+    },
+    "gaussian_noise": {
+      "accuracy": 0.9157,
+      "macro_f1": 0.8036
+    },
+    "occlusion": {
+      "accuracy": 0.9521,
+      "macro_f1": 0.8999
+    },
+    "low_resolution": {
+      "accuracy": 0.9372,
+      "macro_f1": 0.8393
+    }
+  }
+}
