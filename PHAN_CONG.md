@@ -31,11 +31,11 @@ Ghi chú: mỗi sinh viên tối đa 40 điểm mỗi phần; A nhận 45 điể
 | # | Người | Mục | Việc cần làm | Deadline | Sản phẩm bàn giao | Phụ thuộc | Trạng thái |
 |---:|---|---|---|---|---|---|---|
 | 10 | A | 2.2 | Đánh giá trên tập test: Accuracy, Precision/Recall/F1 từng lớp, FPS. | 09/12 | Bảng số liệu. | #6 | [ ] Chưa làm |
-| 11 | C | 1.4 | Cải tiến mô hình (class weight, augmentation mạnh hơn hoặc fine-tune thêm tầng), huấn luyện lại. | 11/12 | `models/model_improved.h5`, mô tả điểm khác. | #6, #10 | [ ] Chưa làm |
+| 11 | C | 1.4 | Cải tiến mô hình (class weight, augmentation mạnh hơn hoặc fine-tune thêm tầng), huấn luyện lại. | 11/12 | `models/model_improved.h5`, mô tả điểm khác. | #6, #10 | [x] Đã làm |
 | 12 | A | 2.3 | Ma trận nhầm lẫn, ảnh dự đoán đúng/sai, phân tích nguyên nhân sai. | 11/12 | Hình ma trận nhầm lẫn, 6–10 ảnh minh họa, đoạn phân tích. | #10 | [ ] Chưa làm |
 | 13 | B | 2.5 | Thử độ bền vững: ánh sáng, nhiễu, mờ, xoay, độ phân giải thấp. | 11/12 | Bảng độ chính xác theo điều kiện. | #6 | [ ] Chưa làm |
 | 14 | B | 2.5 | Ablation: bỏ augmentation, bỏ cân bằng histogram, bỏ transfer learning. | 13/12 | Bảng ablation và nhận xét. | #13 | [ ] Chưa làm |
-| 15 | C | 2.4 | So sánh baseline, mô hình gốc, mô hình cải tiến. | 13/12 | Bảng so sánh, nhận xét. | #7, #10, #11 | [ ] Chưa làm |
+| 15 | C | 2.4 | So sánh baseline, mô hình gốc, mô hình cải tiến. | 13/12 | Bảng so sánh, nhận xét. | #7, #10, #11 | [x] Đã làm |
 | 16 | B | 3.1 | Viết nháp chương Giới thiệu và Cơ sở lý thuyết. | 14/12 | Bản nháp 2 chương. | #8 | [ ] Chưa làm |
 | 17 | Cả nhóm | - | Họp mốc, chốt toàn bộ số liệu, không chạy lại thực nghiệm sau mốc này. | 14/12 | Số liệu cuối. | #10–#15 | [ ] Chưa làm |
 
