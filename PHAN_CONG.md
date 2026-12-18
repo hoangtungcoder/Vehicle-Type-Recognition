@@ -18,10 +18,10 @@ Ghi chú: mỗi sinh viên tối đa 40 điểm mỗi phần; A nhận 45 điể
 |---:|---|---|---|---|---|---|---|
 | 1 | C | 2.1 | Tải dataset, kiểm tra nhãn, xóa ảnh lỗi/trùng, thống nhất tên 4 lớp. | 02/12 | `data/raw/` sạch, danh sách số ảnh mỗi lớp. | - | [ ] Chưa làm |
 | 2 | C | 2.1 | Chia train/val/test 70/15/15, vẽ biểu đồ phân bố lớp. | 03/12 | `data/processed/`, biểu đồ, bảng thống kê. | #1 | [ ] Chưa làm |
-| 3 | A | 1.3 | Dựng code CNN transfer learning, chạy thử trên tập con nhỏ. | 03/12 | `src/train.py` chạy được. | - | [ ] Chưa làm |
+| 3 | A | 1.3 | Dựng code CNN transfer learning, chạy thử trên tập con nhỏ. | 03/12 | `src/train.py` chạy được. | - | [x] Đã xong |
 | 4 | B | 1.1 | Phân tích ảnh đầu vào (nguồn, kích thước, kênh màu, điều kiện chụp), vẽ sơ đồ pipeline. | 03/12 | Sơ đồ pipeline, đoạn mô tả. | #2 | [ ] Chưa làm |
 | 5 | B | 1.2 | Cài module tiền xử lý: resize, chuẩn hóa, cân bằng histogram, khử nhiễu, augmentation. | 05/12 | `src/preprocess.py`, ảnh trước/sau, giải thích lý do chọn. | #4 | [ ] Chưa làm |
-| 6 | A | 1.3 | Huấn luyện đầy đủ, chỉnh learning rate/batch size/epoch. | 06/12 | `models/model_base.h5`, log huấn luyện. | #2, #5 | [ ] Chưa làm |
+| 6 | A | 1.3 | Huấn luyện đầy đủ, chỉnh learning rate/batch size/epoch. | 06/12 | `models/model_base.h5`, log huấn luyện. | #2, #5 | [x] Đã xong |
 | 7 | C | 2.4 | Cài baseline HOG + SVM, huấn luyện và đo kết quả. | 06/12 | `src/baseline.py`, bảng kết quả baseline. | #2 | [ ] Chưa làm |
 | 8 | A | 1.3 | Viết ghi chú nguyên lý (tích chập, pooling, softmax) và ý nghĩa tham số. | 07/12 | Ghi chú cho báo cáo. | #6 | [ ] Chưa làm |
 | 9 | Cả nhóm | - | Họp mốc, chốt giao diện giữa các module. | 07/12 | Biên bản ngắn. | #1–#8 | [ ] Chưa làm |
@@ -30,7 +30,7 @@ Ghi chú: mỗi sinh viên tối đa 40 điểm mỗi phần; A nhận 45 điể
 
 | # | Người | Mục | Việc cần làm | Deadline | Sản phẩm bàn giao | Phụ thuộc | Trạng thái |
 |---:|---|---|---|---|---|---|---|
-| 10 | A | 2.2 | Đánh giá trên tập test: Accuracy, Precision/Recall/F1 từng lớp, FPS. | 09/12 | Bảng số liệu. | #6 | [ ] Chưa làm |
+| 10 | A | 2.2 | Đánh giá trên tập test: Accuracy, Precision/Recall/F1 từng lớp, FPS. | 09/12 | Bảng số liệu. | #6 | [x] Đã xong |
 | 11 | C | 1.4 | Cải tiến mô hình (class weight, augmentation mạnh hơn hoặc fine-tune thêm tầng), huấn luyện lại. | 11/12 | `models/model_improved.h5`, mô tả điểm khác. | #6, #10 | [ ] Chưa làm |
 | 12 | A | 2.3 | Ma trận nhầm lẫn, ảnh dự đoán đúng/sai, phân tích nguyên nhân sai. | 11/12 | Hình ma trận nhầm lẫn, 6–10 ảnh minh họa, đoạn phân tích. | #10 | [ ] Chưa làm |
 | 13 | B | 2.5 | Thử độ bền vững: ánh sáng, nhiễu, mờ, xoay, độ phân giải thấp. | 11/12 | Bảng độ chính xác theo điều kiện. | #6 | [ ] Chưa làm |
